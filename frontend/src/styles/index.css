@@ -1,0 +1,137 @@
+/* ============================================================
+   GameMonitor 全局样式 — 深色数据大屏风格
+   ============================================================ */
+:root {
+  --gm-bg: #0b1220;
+  --gm-bg-soft: #0f172a;
+  --gm-card: #131c2e;
+  --gm-card-border: rgba(148, 163, 184, 0.12);
+  --gm-text: #e2e8f0;
+  --gm-text-secondary: #94a3b8;
+  --gm-primary: #22d3ee;
+  --gm-primary-2: #3b82f6;
+  --gm-purple: #8b5cf6;
+  --gm-orange: #f59e0b;
+  --gm-green: #34d399;
+  --gm-red: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--gm-bg);
+  color: var(--gm-text);
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #27334a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33415e;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Element Plus 暗色细节修正 */
+html.dark {
+  --el-bg-color: #131c2e;
+  --el-bg-color-overlay: #1a2438;
+  --el-fill-color-blank: #131c2e;
+  --el-border-color: #27334a;
+  --el-border-color-light: #1f2a40;
+  --el-text-color-primary: #e2e8f0;
+  --el-text-color-regular: #cbd5e1;
+  --el-color-primary: #22d3ee;
+}
+
+html.dark .el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: rgba(34, 211, 238, 0.06);
+  --el-table-border-color: #1f2a40;
+  --el-table-row-hover-bg-color: rgba(59, 130, 246, 0.08);
+}
+
+/* 通用卡片 */
+.gm-card {
+  background: linear-gradient(160deg, #141e31 0%, #10182a 100%);
+  border: 1px solid var(--gm-card-border);
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.gm-card:hover {
+  border-color: rgba(34, 211, 238, 0.35);
+}
+
+.gm-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gm-text);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gm-card-title::before {
+  content: '';
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--gm-primary), var(--gm-primary-2));
+}
+
+/* 数字强调 */
+.gm-num {
+  font-family: 'DIN Alternate', 'Bahnschrift', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* 通用工具 */
+.text-secondary {
+  color: var(--gm-text-secondary);
+}
+
+/* 页面容器 */
+.gm-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 渐入动画 */
+@keyframes gm-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.gm-anim {
+  animation: gm-fade-up 0.5s ease both;
+}

@@ -1,0 +1,18 @@
+2026-08-03T08:44:00.910799Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-08-03T08:44:01.059371Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe (mysqld 8.4.9) starting as process 8988
+2026-08-03T08:44:01.178521Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-08-03T08:44:02.129072Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-08-03T08:44:02.387884Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-08-03T08:44:02.388506Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-08-03T08:44:02.410887Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-08-03T08:44:02.411125Z 0 [System] [MY-010931] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe: ready for connections. Version: '8.4.9'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-08-03T08:56:51.061717Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-08-03T08:56:51.230164Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe (mysqld 8.4.9) starting as process 12556
+2026-08-03T08:56:51.265403Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-08-03T08:56:51.266012Z 1 [ERROR] [MY-012271] [InnoDB] The innodb_system data file 'ibdata1' must be writable
+2026-08-03T08:56:51.266358Z 1 [ERROR] [MY-012278] [InnoDB] The innodb_system data file 'ibdata1' must be writable
+2026-08-03T08:56:51.266656Z 1 [ERROR] [MY-010334] [Server] Failed to initialize DD Storage Engine
+2026-08-03T08:56:51.267150Z 0 [ERROR] [MY-010020] [Server] Data Dictionary initialization failed.
+2026-08-03T08:56:51.267420Z 0 [ERROR] [MY-010119] [Server] Aborting
+2026-08-03T08:56:51.269217Z 0 [System] [MY-010910] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe: Shutdown complete (mysqld 8.4.9)  MySQL Community Server - GPL.
+2026-08-03T08:56:51.269788Z 0 [System] [MY-015016] [Server] MySQL Server - end.
