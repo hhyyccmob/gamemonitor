@@ -1,0 +1,18 @@
+# mysql
+mysql-data/
+
+# node
+node_modules/
+dist/
+
+# idea
+.idea/
+
+# logs
+*.log
+
+# env
+.env
+
+# java
+target/
